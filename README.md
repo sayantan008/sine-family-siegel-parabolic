@@ -15,7 +15,7 @@ Every map in this family fixes the origin, and the derivative there is $f_\theta
 
 ## Parabolic flower, $\theta = 1/5$
 
-![Parabolic flower](parabolic_flower_1_5.png)
+![Parabolic flower](images/parabolic_flower.png)
 
 ## Method
 

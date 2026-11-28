@@ -44,4 +44,4 @@ Images are written to the `images/` folder. To try a different rational angle, c
 
 ## Author
 
-Subarna Ghosh
+Sayantan Chakraborty

@@ -13,11 +13,11 @@ Every map in this family fixes the origin, and the derivative there is $`f_\thet
 
 ## Siegel disk, θ = (√5 − 1)/2
 
-[Siegel disk](images/siegel_disk.png)
+![Siegel disk](images/siegel_disk.png)
 
 ## Parabolic flower, θ = 1/5
 
-[Parabolic flower](images/parabolic_flower.png)
+![Parabolic flower](images/parabolic_flower.png)
 
 ## Method
 
